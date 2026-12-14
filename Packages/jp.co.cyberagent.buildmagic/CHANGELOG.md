@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.13.0] - 2026-12-14
+
+### Added
+
+- Added support for Unity 6.7.
+- Added the following built-in tasks for Unity 6.7 and later:
+  - PlayerSettings: Metal Write-Only Backbuffer
+  - PlayerSettings.Android: Android Banner Enabled, Icon Source Type, Adaptive Icon Vector Drawable (Background / Foreground / Monochrome), Adaptive Banner Vector Drawable (Background / Foreground), Requested Overlapping Insets, Insets Appearance, System Bars Background
+  - PlayerSettings.Switch: Storage Mode, Persistent Data Path Mount Name, Temporary Cache Path Mount Name
+  - PlayerSettings.Windows: Copy VCRuntime
+- The "EditorUserBuildSettings: Switch NVNAftermath Level" task is now available in Unity 6.3.27f1 and later.
+
 ## [1.12.1] - 2026-09-04
 
 ### Fixed
