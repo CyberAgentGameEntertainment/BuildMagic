@@ -250,7 +250,7 @@ partial class PlayerSettingsSetMacRetinaSupportTaskConfiguration : global::Build
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Run In Background*", PropertyName = @"PlayerSettings.RunInBackground")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Run In Background", PropertyName = @"PlayerSettings.RunInBackground")]
 public class PlayerSettingsSetRunInBackgroundTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetRunInBackgroundTask(global::System.Boolean runInBackground)
@@ -368,7 +368,7 @@ partial class PlayerSettingsSetResetResolutionOnWindowResizeTaskConfiguration : 
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Prebake Collision Meshes*", PropertyName = @"PlayerSettings.BakeCollisionMeshes")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Bake Collision Meshes", PropertyName = @"PlayerSettings.BakeCollisionMeshes")]
 public class PlayerSettingsSetBakeCollisionMeshesTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetBakeCollisionMeshesTask(global::System.Boolean bakeCollisionMeshes)
@@ -483,7 +483,7 @@ partial class PlayerSettingsSetStereoRenderingPathTaskConfiguration : global::Bu
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Frame Timing Stats", PropertyName = @"PlayerSettings.EnableFrameTimingStats")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Enable Frame Timing Stats", PropertyName = @"PlayerSettings.EnableFrameTimingStats")]
 public class PlayerSettingsSetEnableFrameTimingStatsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetEnableFrameTimingStatsTask(global::System.Boolean enableFrameTimingStats)
@@ -506,7 +506,7 @@ partial class PlayerSettingsSetEnableFrameTimingStatsTaskConfiguration : global:
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: OpenGL: Profiler GPU Recorders", PropertyName = @"PlayerSettings.EnableOpenGLProfilerGPURecorders")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Enable Open GLProfiler GPURecorders", PropertyName = @"PlayerSettings.EnableOpenGLProfilerGPURecorders")]
 public class PlayerSettingsSetEnableOpenGLProfilerGPURecordersTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetEnableOpenGLProfilerGPURecordersTask(global::System.Boolean enableOpenGLProfilerGPURecorders)
@@ -529,7 +529,7 @@ partial class PlayerSettingsSetEnableOpenGLProfilerGPURecordersTaskConfiguration
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use HDR Display Output*", PropertyName = @"PlayerSettings.UseHDRDisplay")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use HDRDisplay", PropertyName = @"PlayerSettings.UseHDRDisplay")]
 public class PlayerSettingsSetUseHDRDisplayTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetUseHDRDisplayTask(global::System.Boolean useHDRDisplay)
@@ -598,7 +598,7 @@ partial class PlayerSettingsSetVisibleInBackgroundTaskConfiguration : global::Bu
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allow Fullscreen Switch*", PropertyName = @"PlayerSettings.AllowFullscreenSwitch")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allow Fullscreen Switch", PropertyName = @"PlayerSettings.AllowFullscreenSwitch")]
 public class PlayerSettingsSetAllowFullscreenSwitchTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowFullscreenSwitchTask(global::System.Boolean allowFullscreenSwitch)
@@ -644,7 +644,7 @@ partial class PlayerSettingsSetForceSingleInstanceTaskConfiguration : global::Bu
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use DXGI flip model swapchain for D3D11", PropertyName = @"PlayerSettings.UseFlipModelSwapchain")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use Flip Model Swapchain", PropertyName = @"PlayerSettings.UseFlipModelSwapchain")]
 public class PlayerSettingsSetUseFlipModelSwapchainTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetUseFlipModelSwapchainTask(global::System.Boolean useFlipModelSwapchain)
@@ -693,7 +693,7 @@ partial class PlayerSettingsSetOpenGLRequireES31TaskConfiguration : global::Buil
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Require ES3.1+AEP", PropertyName = @"PlayerSettings.OpenGLRequireES31AEP")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Open GLRequire ES31 AEP", PropertyName = @"PlayerSettings.OpenGLRequireES31AEP")]
 public class PlayerSettingsSetOpenGLRequireES31AEPTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetOpenGLRequireES31AEPTask(global::System.Boolean openGLRequireES31AEP)
@@ -716,7 +716,7 @@ partial class PlayerSettingsSetOpenGLRequireES31AEPTaskConfiguration : global::B
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Require ES3.2", PropertyName = @"PlayerSettings.OpenGLRequireES32")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Open GLRequire ES32", PropertyName = @"PlayerSettings.OpenGLRequireES32")]
 public class PlayerSettingsSetOpenGLRequireES32Task : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetOpenGLRequireES32Task(global::System.Boolean openGLRequireES32)
@@ -785,7 +785,7 @@ partial class PlayerSettingsSetVirtualRealitySplashScreenTaskConfiguration : glo
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Preloaded Assets*", PropertyName = @"PlayerSettings.SetPreloadedAssets()")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Preloaded Assets", PropertyName = @"PlayerSettings.SetPreloadedAssets()")]
 public class PlayerSettingsSetPreloadedAssetsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetPreloadedAssetsTask(global::UnityEngine.Object[] assets)
@@ -1479,7 +1479,10 @@ partial class PlayerSettingsSetSuppressCommonWarningsTaskConfiguration : global:
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allow 'unsafe' Code", PropertyName = @"PlayerSettings.AllowUnsafeCode")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allow Unsafe Code", PropertyName = @"PlayerSettings.AllowUnsafeCode")]
+#if UNITY_6000_7_OR_NEWER
+[global::System.Obsolete]
+#endif
 public class PlayerSettingsSetAllowUnsafeCodeTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowUnsafeCodeTask(global::System.Boolean allowUnsafeCode)
@@ -1502,7 +1505,7 @@ partial class PlayerSettingsSetAllowUnsafeCodeTaskConfiguration : global::BuildM
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use incremental GC*", PropertyName = @"PlayerSettings.GcIncremental")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Gc Incremental", PropertyName = @"PlayerSettings.GcIncremental")]
 public class PlayerSettingsSetGcIncrementalTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetGcIncrementalTask(global::System.Boolean gcIncremental)
@@ -1575,7 +1578,10 @@ partial class PlayerSettingsSetKeyaliasPassTaskConfiguration : global::BuildMagi
 }
 #endif
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: GPU Skinning*", PropertyName = @"PlayerSettings.GpuSkinning")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Gpu Skinning", PropertyName = @"PlayerSettings.GpuSkinning")]
+#if UNITY_6000_7_OR_NEWER
+[global::System.Obsolete]
+#endif
 public class PlayerSettingsSetGpuSkinningTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetGpuSkinningTask(global::System.Boolean gpuSkinning)
@@ -1721,7 +1727,7 @@ partial class PlayerSettingsSetActionOnDotNetUnhandledExceptionTaskConfiguration
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Log Obj-C Uncaught Exceptions*", PropertyName = @"PlayerSettings.LogObjCUncaughtExceptions")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Log Obj CUncaught Exceptions", PropertyName = @"PlayerSettings.LogObjCUncaughtExceptions")]
 public class PlayerSettingsSetLogObjCUncaughtExceptionsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetLogObjCUncaughtExceptionsTask(global::System.Boolean logObjCUncaughtExceptions)
@@ -1813,7 +1819,7 @@ partial class PlayerSettingsSetStatusBarHiddenTaskConfiguration : global::BuildM
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Strip Engine Code*", PropertyName = @"PlayerSettings.StripEngineCode")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Strip Engine Code", PropertyName = @"PlayerSettings.StripEngineCode")]
 public class PlayerSettingsSetStripEngineCodeTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetStripEngineCodeTask(global::System.Boolean stripEngineCode)
@@ -1859,7 +1865,7 @@ partial class PlayerSettingsSetDefaultInterfaceOrientationTaskConfiguration : gl
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Portrait", PropertyName = @"PlayerSettings.AllowedAutorotateToPortrait")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allowed Autorotate To Portrait", PropertyName = @"PlayerSettings.AllowedAutorotateToPortrait")]
 public class PlayerSettingsSetAllowedAutorotateToPortraitTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowedAutorotateToPortraitTask(global::System.Boolean allowedAutorotateToPortrait)
@@ -1882,7 +1888,7 @@ partial class PlayerSettingsSetAllowedAutorotateToPortraitTaskConfiguration : gl
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Portrait Upside Down", PropertyName = @"PlayerSettings.AllowedAutorotateToPortraitUpsideDown")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allowed Autorotate To Portrait Upside Down", PropertyName = @"PlayerSettings.AllowedAutorotateToPortraitUpsideDown")]
 public class PlayerSettingsSetAllowedAutorotateToPortraitUpsideDownTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowedAutorotateToPortraitUpsideDownTask(global::System.Boolean allowedAutorotateToPortraitUpsideDown)
@@ -1905,7 +1911,7 @@ partial class PlayerSettingsSetAllowedAutorotateToPortraitUpsideDownTaskConfigur
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Landscape Right", PropertyName = @"PlayerSettings.AllowedAutorotateToLandscapeRight")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allowed Autorotate To Landscape Right", PropertyName = @"PlayerSettings.AllowedAutorotateToLandscapeRight")]
 public class PlayerSettingsSetAllowedAutorotateToLandscapeRightTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowedAutorotateToLandscapeRightTask(global::System.Boolean allowedAutorotateToLandscapeRight)
@@ -1928,7 +1934,7 @@ partial class PlayerSettingsSetAllowedAutorotateToLandscapeRightTaskConfiguratio
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Landscape Left", PropertyName = @"PlayerSettings.AllowedAutorotateToLandscapeLeft")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allowed Autorotate To Landscape Left", PropertyName = @"PlayerSettings.AllowedAutorotateToLandscapeLeft")]
 public class PlayerSettingsSetAllowedAutorotateToLandscapeLeftTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowedAutorotateToLandscapeLeftTask(global::System.Boolean allowedAutorotateToLandscapeLeft)
@@ -1977,7 +1983,7 @@ partial class PlayerSettingsSetUseAnimatedAutorotationTaskConfiguration : global
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use 32-bit Display Buffer*", PropertyName = @"PlayerSettings.Use32BitDisplayBuffer")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Use 32 Bit Display Buffer", PropertyName = @"PlayerSettings.Use32BitDisplayBuffer")]
 public class PlayerSettingsSetUse32BitDisplayBufferTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetUse32BitDisplayBufferTask(global::System.Boolean use32BitDisplayBuffer)
@@ -2000,7 +2006,7 @@ partial class PlayerSettingsSetUse32BitDisplayBufferTaskConfiguration : global::
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Render Over Native UI*", PropertyName = @"PlayerSettings.PreserveFramebufferAlpha")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Preserve Framebuffer Alpha", PropertyName = @"PlayerSettings.PreserveFramebufferAlpha")]
 public class PlayerSettingsSetPreserveFramebufferAlphaTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetPreserveFramebufferAlphaTask(global::System.Boolean preserveFramebufferAlpha)
@@ -2023,7 +2029,7 @@ partial class PlayerSettingsSetPreserveFramebufferAlphaTaskConfiguration : globa
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Optimize Mesh Data*", PropertyName = @"PlayerSettings.StripUnusedMeshComponents")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Strip Unused Mesh Components", PropertyName = @"PlayerSettings.StripUnusedMeshComponents")]
 public class PlayerSettingsSetStripUnusedMeshComponentsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetStripUnusedMeshComponentsTask(global::System.Boolean stripUnusedMeshComponents)
@@ -2046,7 +2052,7 @@ partial class PlayerSettingsSetStripUnusedMeshComponentsTaskConfiguration : glob
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Strict shader variant matching*", PropertyName = @"PlayerSettings.StrictShaderVariantMatching")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Strict Shader Variant Matching", PropertyName = @"PlayerSettings.StrictShaderVariantMatching")]
 public class PlayerSettingsSetStrictShaderVariantMatchingTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetStrictShaderVariantMatchingTask(global::System.Boolean strictShaderVariantMatching)
@@ -2069,7 +2075,7 @@ partial class PlayerSettingsSetStrictShaderVariantMatchingTaskConfiguration : gl
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Texture Mipmap Stripping*", PropertyName = @"PlayerSettings.MipStripping")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Mip Stripping", PropertyName = @"PlayerSettings.MipStripping")]
 public class PlayerSettingsSetMipStrippingTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetMipStrippingTask(global::System.Boolean mipStripping)
@@ -2164,7 +2170,7 @@ partial class PlayerSettingsSetCursorHotspotTaskConfiguration : global::BuildMag
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Accelerometer Frequency*", PropertyName = @"PlayerSettings.AccelerometerFrequency")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Accelerometer Frequency", PropertyName = @"PlayerSettings.AccelerometerFrequency")]
 public class PlayerSettingsSetAccelerometerFrequencyTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAccelerometerFrequencyTask(global::System.Int32 accelerometerFrequency)
@@ -2242,7 +2248,7 @@ partial class PlayerSettingsSetStackTraceLogTypeTaskConfiguration : global::Buil
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Mute Other Audio Sources*", PropertyName = @"PlayerSettings.MuteOtherAudioSources")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Mute Other Audio Sources", PropertyName = @"PlayerSettings.MuteOtherAudioSources")]
 public class PlayerSettingsSetMuteOtherAudioSourcesTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetMuteOtherAudioSourcesTask(global::System.Boolean muteOtherAudioSources)
@@ -2265,7 +2271,7 @@ partial class PlayerSettingsSetMuteOtherAudioSourcesTaskConfiguration : global::
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Clamp BlendShapes (Deprecated)*", PropertyName = @"PlayerSettings.LegacyClampBlendShapeWeights")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Legacy Clamp Blend Shape Weights", PropertyName = @"PlayerSettings.LegacyClampBlendShapeWeights")]
 public class PlayerSettingsSetLegacyClampBlendShapeWeightsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetLegacyClampBlendShapeWeightsTask(global::System.Boolean legacyClampBlendShapeWeights)
@@ -2403,7 +2409,7 @@ partial class PlayerSettingsSetShaderPrecisionModelTaskConfiguration : global::B
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Disable Depth and Stencil*", PropertyName = @"PlayerSettings.Android.DisableDepthAndStencilBuffers")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Disable Depth And Stencil Buffers", PropertyName = @"PlayerSettings.Android.DisableDepthAndStencilBuffers")]
 public class PlayerSettingsAndroidSetDisableDepthAndStencilBuffersTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsAndroidSetDisableDepthAndStencilBuffersTask(global::System.Boolean disableDepthAndStencilBuffers)
@@ -2766,6 +2772,9 @@ partial class PlayerSettingsAndroidSetAndroidIsGameTaskConfiguration : global::B
 }
 // [2022.3.0f1 - (latest)]
 [global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: ARCore Enabled", PropertyName = @"PlayerSettings.Android.ARCoreEnabled")]
+#if UNITY_6000_7_OR_NEWER
+[global::System.Obsolete]
+#endif
 public class PlayerSettingsAndroidSetARCoreEnabledTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsAndroidSetARCoreEnabledTask(global::System.Boolean ARCoreEnabled)
@@ -3315,7 +3324,7 @@ partial class PlayerSettingsIOSSetBuildNumberTaskConfiguration : global::BuildMa
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Disable Depth and Stencil*", PropertyName = @"PlayerSettings.IOS.DisableDepthAndStencilBuffers")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Disable Depth And Stencil Buffers", PropertyName = @"PlayerSettings.IOS.DisableDepthAndStencilBuffers")]
 public class PlayerSettingsIOSSetDisableDepthAndStencilBuffersTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsIOSSetDisableDepthAndStencilBuffersTask(global::System.Boolean disableDepthAndStencilBuffers)
@@ -3775,7 +3784,7 @@ partial class PlayerSettingsIOSSetAppleEnableAutomaticSigningTaskConfiguration :
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Camera Usage Description*", PropertyName = @"PlayerSettings.IOS.CameraUsageDescription")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Camera Usage Description", PropertyName = @"PlayerSettings.IOS.CameraUsageDescription")]
 public class PlayerSettingsIOSSetCameraUsageDescriptionTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsIOSSetCameraUsageDescriptionTask(global::System.String cameraUsageDescription)
@@ -3798,7 +3807,7 @@ partial class PlayerSettingsIOSSetCameraUsageDescriptionTaskConfiguration : glob
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Location Usage Description*", PropertyName = @"PlayerSettings.IOS.LocationUsageDescription")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Location Usage Description", PropertyName = @"PlayerSettings.IOS.LocationUsageDescription")]
 public class PlayerSettingsIOSSetLocationUsageDescriptionTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsIOSSetLocationUsageDescriptionTask(global::System.String locationUsageDescription)
@@ -3821,7 +3830,7 @@ partial class PlayerSettingsIOSSetLocationUsageDescriptionTaskConfiguration : gl
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Microphone Usage Description*", PropertyName = @"PlayerSettings.IOS.MicrophoneUsageDescription")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Microphone Usage Description", PropertyName = @"PlayerSettings.IOS.MicrophoneUsageDescription")]
 public class PlayerSettingsIOSSetMicrophoneUsageDescriptionTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsIOSSetMicrophoneUsageDescriptionTask(global::System.String microphoneUsageDescription)
@@ -3938,7 +3947,7 @@ public class PlayerSettingsIOSSetiPadLaunchScreenTypeTask : global::BuildMagicEd
     private readonly global::UnityEditor.iOSLaunchScreenType type;
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: Supported URL schemes*", PropertyName = @"PlayerSettings.IOS.IOSUrlSchemes")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.IOS: iOS URLSchemes", PropertyName = @"PlayerSettings.IOS.IOSUrlSchemes")]
 public class PlayerSettingsIOSSetIOSUrlSchemesTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsIOSSetIOSUrlSchemesTask(global::System.String[] iOSUrlSchemes)
@@ -4306,7 +4315,7 @@ partial class PlayerSettingsMacOSSetApplicationCategoryTypeTaskConfiguration : g
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.MacOS: Camera Usage Description*", PropertyName = @"PlayerSettings.MacOS.CameraUsageDescription")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.MacOS: Camera Usage Description", PropertyName = @"PlayerSettings.MacOS.CameraUsageDescription")]
 public class PlayerSettingsMacOSSetCameraUsageDescriptionTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsMacOSSetCameraUsageDescriptionTask(global::System.String cameraUsageDescription)
@@ -4329,7 +4338,7 @@ partial class PlayerSettingsMacOSSetCameraUsageDescriptionTaskConfiguration : gl
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.MacOS: Microphone Usage Description*", PropertyName = @"PlayerSettings.MacOS.MicrophoneUsageDescription")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.MacOS: Microphone Usage Description", PropertyName = @"PlayerSettings.MacOS.MicrophoneUsageDescription")]
 public class PlayerSettingsMacOSSetMicrophoneUsageDescriptionTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsMacOSSetMicrophoneUsageDescriptionTask(global::System.String microphoneUsageDescription)
@@ -8528,7 +8537,7 @@ partial class PlayerSettingsTvOSSetRequireExtendedGameControllerTaskConfiguratio
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: SRGB Write Mode*", PropertyName = @"PlayerSettings.VulkanEnableSetSRGBWrite")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Vulkan Enable Set SRGBWrite", PropertyName = @"PlayerSettings.VulkanEnableSetSRGBWrite")]
 public class PlayerSettingsSetVulkanEnableSetSRGBWriteTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetVulkanEnableSetSRGBWriteTask(global::System.Boolean vulkanEnableSetSRGBWrite)
@@ -8551,7 +8560,7 @@ partial class PlayerSettingsSetVulkanEnableSetSRGBWriteTaskConfiguration : globa
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Number of swapchain buffers*", PropertyName = @"PlayerSettings.VulkanNumSwapchainBuffers")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Vulkan Num Swapchain Buffers", PropertyName = @"PlayerSettings.VulkanNumSwapchainBuffers")]
 public class PlayerSettingsSetVulkanNumSwapchainBuffersTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetVulkanNumSwapchainBuffersTask(global::System.UInt32 vulkanNumSwapchainBuffers)
@@ -8574,7 +8583,7 @@ partial class PlayerSettingsSetVulkanNumSwapchainBuffersTaskConfiguration : glob
     }
 }
 // [2022.3.0f1 - (latest)]
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Get swapchain image late as possible*", PropertyName = @"PlayerSettings.VulkanEnableLateAcquireNextImage")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Vulkan Enable Late Acquire Next Image", PropertyName = @"PlayerSettings.VulkanEnableLateAcquireNextImage")]
 public class PlayerSettingsSetVulkanEnableLateAcquireNextImageTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetVulkanEnableLateAcquireNextImageTask(global::System.Boolean vulkanEnableLateAcquireNextImage)
@@ -10625,7 +10634,7 @@ partial class PlayerSettingsVisionOSSetTargetOSVersionStringTaskConfiguration : 
 #endif
 // [2022.3.8f1 - (2022.3 latest)], [2023.1.9f1 - (latest)]
 #if UNITY_2022_3_OR_NEWER && !UNITY_2023_1_OR_NEWER && !UNITY_2022_3_7 && !UNITY_2022_3_6 && !UNITY_2022_3_5 && !UNITY_2022_3_4 && !UNITY_2022_3_3 && !UNITY_2022_3_2 && !UNITY_2022_3_1 || UNITY_2023_1_OR_NEWER && !UNITY_2023_1_8 && !UNITY_2023_1_7 && !UNITY_2023_1_6 && !UNITY_2023_1_5 && !UNITY_2023_1_4 && !UNITY_2023_1_3 && !UNITY_2023_1_2 && !UNITY_2023_1_1 && !UNITY_2023_1_0
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Enable Dedicated Server optimizations", PropertyName = @"PlayerSettings.DedicatedServerOptimizations")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Dedicated Server Optimizations", PropertyName = @"PlayerSettings.DedicatedServerOptimizations")]
 public class PlayerSettingsSetDedicatedServerOptimizationsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetDedicatedServerOptimizationsTask(global::System.Boolean dedicatedServerOptimizations)
@@ -10700,7 +10709,7 @@ partial class PlayerSettingsSwitchSetEnableFileSystemTraceTaskConfiguration : gl
 #endif
 // [2022.3.11f1 - (2022.3 latest)], [2023.1.12f1 - (latest)]
 #if UNITY_2022_3_OR_NEWER && !UNITY_2023_1_OR_NEWER && !UNITY_2022_3_10 && !UNITY_2022_3_9 && !UNITY_2022_3_8 && !UNITY_2022_3_7 && !UNITY_2022_3_6 && !UNITY_2022_3_5 && !UNITY_2022_3_4 && !UNITY_2022_3_3 && !UNITY_2022_3_2 && !UNITY_2022_3_1 || UNITY_2023_1_OR_NEWER && !UNITY_2023_1_11 && !UNITY_2023_1_10 && !UNITY_2023_1_9 && !UNITY_2023_1_8 && !UNITY_2023_1_7 && !UNITY_2023_1_6 && !UNITY_2023_1_5 && !UNITY_2023_1_4 && !UNITY_2023_1_3 && !UNITY_2023_1_2 && !UNITY_2023_1_1 && !UNITY_2023_1_0
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allow HDR Display Output*", PropertyName = @"PlayerSettings.AllowHDRDisplaySupport")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Allow HDRDisplay Support", PropertyName = @"PlayerSettings.AllowHDRDisplaySupport")]
 public class PlayerSettingsSetAllowHDRDisplaySupportTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAllowHDRDisplaySupportTask(global::System.Boolean allowHDRDisplaySupport)
@@ -11614,7 +11623,7 @@ partial class PlayerSettingsWebGLSetEnableSubmoduleStrippingCompatibilityTaskCon
 #endif
 // [6000.2.7f2 - (latest)]
 #if UNITY_6000_2_OR_NEWER && !UNITY_6000_2_6 && !UNITY_6000_2_6 && !UNITY_6000_2_5 && !UNITY_6000_2_4 && !UNITY_6000_2_3 && !UNITY_6000_2_2 && !UNITY_6000_2_1 && !UNITY_6000_2_0
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Device Filtering Asset", PropertyName = @"PlayerSettings.D3D12DeviceFilterListAsset")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: D3d 12 Device Filter List Asset", PropertyName = @"PlayerSettings.D3D12DeviceFilterListAsset")]
 public class PlayerSettingsSetD3D12DeviceFilterListAssetTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetD3D12DeviceFilterListAssetTask(global::UnityEngine.D3D12DeviceFilterLists d3D12DeviceFilterListAsset)
@@ -11698,7 +11707,7 @@ partial class PlayerSettingsSetIl2CppLTOModeTaskConfiguration : global::BuildMag
 #endif
 // [6000.5.0f1 - (latest)]
 #if UNITY_6000_5_OR_NEWER
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Adjust iOS FPS based on thermal state", PropertyName = @"PlayerSettings.AdjustIOSFPSUsingThermalState")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Adjust IOSFPSUsing Thermal State", PropertyName = @"PlayerSettings.AdjustIOSFPSUsingThermalState")]
 public class PlayerSettingsSetAdjustIOSFPSUsingThermalStateTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetAdjustIOSFPSUsingThermalStateTask(global::System.Boolean adjustIOSFPSUsingThermalState)
@@ -11907,7 +11916,7 @@ partial class PlayerSettingsSetManagedCodeVariantTaskConfiguration : global::Bui
 #endif
 // [6000.6.0f1 - (latest)]
 #if UNITY_6000_6_OR_NEWER
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Call OnDisable On AssetBundle Unload", PropertyName = @"PlayerSettings.CallOnDisableOnAssetBundleUnload")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Call On Disable On Asset Bundle Unload", PropertyName = @"PlayerSettings.CallOnDisableOnAssetBundleUnload")]
 public class PlayerSettingsSetCallOnDisableOnAssetBundleUnloadTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetCallOnDisableOnAssetBundleUnloadTask(global::System.Boolean callOnDisableOnAssetBundleUnload)
@@ -11932,7 +11941,7 @@ partial class PlayerSettingsSetCallOnDisableOnAssetBundleUnloadTaskConfiguration
 #endif
 // [6000.6.0f1 - (latest)]
 #if UNITY_6000_6_OR_NEWER
-[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Device Filtering Asset", PropertyName = @"PlayerSettings.WebGPUDeviceFilterListAsset")]
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Web GPUDevice Filter List Asset", PropertyName = @"PlayerSettings.WebGPUDeviceFilterListAsset")]
 public class PlayerSettingsSetWebGPUDeviceFilterListAssetTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
 {
     public PlayerSettingsSetWebGPUDeviceFilterListAssetTask(global::UnityEngine.WebGPUDeviceFilterLists webGPUDeviceFilterListAsset)
@@ -12001,6 +12010,375 @@ partial class PlayerSettingsWebGLSetProgressiveAssetLoadingTaskConfiguration : g
     void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
     {
         var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.WebGL.progressiveAssetLoading;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings: Metal Framebuffer Only", PropertyName = @"PlayerSettings.MetalFramebufferOnly")]
+public class PlayerSettingsSetMetalFramebufferOnlyTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsSetMetalFramebufferOnlyTask(global::System.Boolean metalFramebufferOnly)
+    {
+        this.metalFramebufferOnly = metalFramebufferOnly;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.metalFramebufferOnly = this.metalFramebufferOnly;
+    }
+    private readonly global::System.Boolean metalFramebufferOnly;
+}
+partial class PlayerSettingsSetMetalFramebufferOnlyTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.metalFramebufferOnly;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Android Banner Enabled", PropertyName = @"PlayerSettings.Android.AndroidBannerEnabled")]
+public class PlayerSettingsAndroidSetAndroidBannerEnabledTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetAndroidBannerEnabledTask(global::System.Boolean androidBannerEnabled)
+    {
+        this.androidBannerEnabled = androidBannerEnabled;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.androidBannerEnabled = this.androidBannerEnabled;
+    }
+    private readonly global::System.Boolean androidBannerEnabled;
+}
+partial class PlayerSettingsAndroidSetAndroidBannerEnabledTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.androidBannerEnabled;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Icon Source Type", PropertyName = @"PlayerSettings.Android.IconSourceType")]
+public class PlayerSettingsAndroidSetIconSourceTypeTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetIconSourceTypeTask(global::UnityEditor.AndroidIconSourceType iconSourceType)
+    {
+        this.iconSourceType = iconSourceType;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.iconSourceType = this.iconSourceType;
+    }
+    private readonly global::UnityEditor.AndroidIconSourceType iconSourceType;
+}
+partial class PlayerSettingsAndroidSetIconSourceTypeTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.iconSourceType;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Adaptive Icon Vector Drawable Background", PropertyName = @"PlayerSettings.Android.AdaptiveIconVectorDrawableBackground")]
+public class PlayerSettingsAndroidSetAdaptiveIconVectorDrawableBackgroundTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetAdaptiveIconVectorDrawableBackgroundTask(global::UnityEngine.TextAsset adaptiveIconVectorDrawableBackground)
+    {
+        this.adaptiveIconVectorDrawableBackground = adaptiveIconVectorDrawableBackground;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.adaptiveIconVectorDrawableBackground = this.adaptiveIconVectorDrawableBackground;
+    }
+    private readonly global::UnityEngine.TextAsset adaptiveIconVectorDrawableBackground;
+}
+partial class PlayerSettingsAndroidSetAdaptiveIconVectorDrawableBackgroundTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.adaptiveIconVectorDrawableBackground;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Adaptive Icon Vector Drawable Foreground", PropertyName = @"PlayerSettings.Android.AdaptiveIconVectorDrawableForeground")]
+public class PlayerSettingsAndroidSetAdaptiveIconVectorDrawableForegroundTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetAdaptiveIconVectorDrawableForegroundTask(global::UnityEngine.TextAsset adaptiveIconVectorDrawableForeground)
+    {
+        this.adaptiveIconVectorDrawableForeground = adaptiveIconVectorDrawableForeground;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.adaptiveIconVectorDrawableForeground = this.adaptiveIconVectorDrawableForeground;
+    }
+    private readonly global::UnityEngine.TextAsset adaptiveIconVectorDrawableForeground;
+}
+partial class PlayerSettingsAndroidSetAdaptiveIconVectorDrawableForegroundTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.adaptiveIconVectorDrawableForeground;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Adaptive Icon Vector Drawable Monochrome", PropertyName = @"PlayerSettings.Android.AdaptiveIconVectorDrawableMonochrome")]
+public class PlayerSettingsAndroidSetAdaptiveIconVectorDrawableMonochromeTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetAdaptiveIconVectorDrawableMonochromeTask(global::UnityEngine.TextAsset adaptiveIconVectorDrawableMonochrome)
+    {
+        this.adaptiveIconVectorDrawableMonochrome = adaptiveIconVectorDrawableMonochrome;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.adaptiveIconVectorDrawableMonochrome = this.adaptiveIconVectorDrawableMonochrome;
+    }
+    private readonly global::UnityEngine.TextAsset adaptiveIconVectorDrawableMonochrome;
+}
+partial class PlayerSettingsAndroidSetAdaptiveIconVectorDrawableMonochromeTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.adaptiveIconVectorDrawableMonochrome;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Adaptive Banner Vector Drawable Background", PropertyName = @"PlayerSettings.Android.AdaptiveBannerVectorDrawableBackground")]
+public class PlayerSettingsAndroidSetAdaptiveBannerVectorDrawableBackgroundTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetAdaptiveBannerVectorDrawableBackgroundTask(global::UnityEngine.TextAsset adaptiveBannerVectorDrawableBackground)
+    {
+        this.adaptiveBannerVectorDrawableBackground = adaptiveBannerVectorDrawableBackground;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.adaptiveBannerVectorDrawableBackground = this.adaptiveBannerVectorDrawableBackground;
+    }
+    private readonly global::UnityEngine.TextAsset adaptiveBannerVectorDrawableBackground;
+}
+partial class PlayerSettingsAndroidSetAdaptiveBannerVectorDrawableBackgroundTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.adaptiveBannerVectorDrawableBackground;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Adaptive Banner Vector Drawable Foreground", PropertyName = @"PlayerSettings.Android.AdaptiveBannerVectorDrawableForeground")]
+public class PlayerSettingsAndroidSetAdaptiveBannerVectorDrawableForegroundTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetAdaptiveBannerVectorDrawableForegroundTask(global::UnityEngine.TextAsset adaptiveBannerVectorDrawableForeground)
+    {
+        this.adaptiveBannerVectorDrawableForeground = adaptiveBannerVectorDrawableForeground;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.adaptiveBannerVectorDrawableForeground = this.adaptiveBannerVectorDrawableForeground;
+    }
+    private readonly global::UnityEngine.TextAsset adaptiveBannerVectorDrawableForeground;
+}
+partial class PlayerSettingsAndroidSetAdaptiveBannerVectorDrawableForegroundTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.adaptiveBannerVectorDrawableForeground;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Requested Overlapping Insets", PropertyName = @"PlayerSettings.Android.RequestedOverlappingInsets")]
+public class PlayerSettingsAndroidSetRequestedOverlappingInsetsTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetRequestedOverlappingInsetsTask(global::UnityEditor.AndroidWindowInsetsType requestedOverlappingInsets)
+    {
+        this.requestedOverlappingInsets = requestedOverlappingInsets;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.requestedOverlappingInsets = this.requestedOverlappingInsets;
+    }
+    private readonly global::UnityEditor.AndroidWindowInsetsType requestedOverlappingInsets;
+}
+partial class PlayerSettingsAndroidSetRequestedOverlappingInsetsTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.requestedOverlappingInsets;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: Insets Appearance", PropertyName = @"PlayerSettings.Android.SetInsetsAppearance()")]
+public class PlayerSettingsAndroidSetInsetsAppearanceTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetInsetsAppearanceTask(global::UnityEditor.AndroidWindowInsetsType types, global::UnityEditor.AndroidWindowInsetsAppearance appearance)
+    {
+        this.types = types;
+        this.appearance = appearance;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+                global::UnityEditor.PlayerSettings.Android.SetInsetsAppearance(this.types, this.appearance);
+    }
+    private readonly global::UnityEditor.AndroidWindowInsetsType types;
+    private readonly global::UnityEditor.AndroidWindowInsetsAppearance appearance;
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Android: System Bars Background", PropertyName = @"PlayerSettings.Android.SystemBarsBackground")]
+public class PlayerSettingsAndroidSetSystemBarsBackgroundTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsAndroidSetSystemBarsBackgroundTask(global::UnityEditor.AndroidSystemBarsBackground systemBarsBackground)
+    {
+        this.systemBarsBackground = systemBarsBackground;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Android.systemBarsBackground = this.systemBarsBackground;
+    }
+    private readonly global::UnityEditor.AndroidSystemBarsBackground systemBarsBackground;
+}
+partial class PlayerSettingsAndroidSetSystemBarsBackgroundTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Android.systemBarsBackground;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Switch: Storage Mode", PropertyName = @"PlayerSettings.Switch.StorageMode")]
+public class PlayerSettingsSwitchSetStorageModeTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsSwitchSetStorageModeTask(global::UnityEditor.PlayerSettings.Switch.StorageMode storageMode)
+    {
+        this.storageMode = storageMode;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Switch.storageMode = this.storageMode;
+    }
+    private readonly global::UnityEditor.PlayerSettings.Switch.StorageMode storageMode;
+}
+partial class PlayerSettingsSwitchSetStorageModeTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Switch.storageMode;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Switch: Persistent Data Path Mount Name", PropertyName = @"PlayerSettings.Switch.PersistentDataPathMountName")]
+public class PlayerSettingsSwitchSetPersistentDataPathMountNameTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsSwitchSetPersistentDataPathMountNameTask(global::System.String persistentDataPathMountName)
+    {
+        this.persistentDataPathMountName = persistentDataPathMountName;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Switch.persistentDataPathMountName = this.persistentDataPathMountName;
+    }
+    private readonly global::System.String persistentDataPathMountName;
+}
+partial class PlayerSettingsSwitchSetPersistentDataPathMountNameTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Switch.persistentDataPathMountName;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Switch: Temporary Cache Path Mount Name", PropertyName = @"PlayerSettings.Switch.TemporaryCachePathMountName")]
+public class PlayerSettingsSwitchSetTemporaryCachePathMountNameTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsSwitchSetTemporaryCachePathMountNameTask(global::System.String temporaryCachePathMountName)
+    {
+        this.temporaryCachePathMountName = temporaryCachePathMountName;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Switch.temporaryCachePathMountName = this.temporaryCachePathMountName;
+    }
+    private readonly global::System.String temporaryCachePathMountName;
+}
+partial class PlayerSettingsSwitchSetTemporaryCachePathMountNameTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Switch.temporaryCachePathMountName;
+        this.Value = __BUILDMAGIC__0;
+    }
+}
+#endif
+// [6000.7.0f1 - (latest)]
+#if UNITY_6000_7_OR_NEWER
+[global::BuildMagicEditor.GenerateBuildTaskAccessories(@"PlayerSettings.Windows: Copy VCRuntime", PropertyName = @"PlayerSettings.Windows.CopyVCRuntime")]
+public class PlayerSettingsWindowsSetCopyVCRuntimeTask : global::BuildMagicEditor.BuildTaskBase<global::BuildMagicEditor.IPreBuildContext>
+{
+    public PlayerSettingsWindowsSetCopyVCRuntimeTask(global::System.Boolean copyVCRuntime)
+    {
+        this.copyVCRuntime = copyVCRuntime;
+    }
+
+    public override void Run(global::BuildMagicEditor.IPreBuildContext context)
+    {
+        global::UnityEditor.PlayerSettings.Windows.copyVCRuntime = this.copyVCRuntime;
+    }
+    private readonly global::System.Boolean copyVCRuntime;
+}
+partial class PlayerSettingsWindowsSetCopyVCRuntimeTaskConfiguration : global::BuildMagicEditor.IProjectSettingApplier
+{
+    void global::BuildMagicEditor.IProjectSettingApplier.ApplyProjectSetting()
+    {
+        var __BUILDMAGIC__0 = global::UnityEditor.PlayerSettings.Windows.copyVCRuntime;
         this.Value = __BUILDMAGIC__0;
     }
 }
