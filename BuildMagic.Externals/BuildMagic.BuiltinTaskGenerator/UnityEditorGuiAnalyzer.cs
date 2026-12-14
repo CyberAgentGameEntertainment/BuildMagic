@@ -147,9 +147,9 @@ public class UnityEditorGuiAnalyzer
 
                 labelArgument = labelArgument != null ? ResolveStoredValue(labelArgument) : null;
 
-                // if the label is localized, EditorGUI.TrTextContent() is called, so expand the arguments
+                // if the label is localized, EditorGUIUtility.TrTextContent() or L10n.TextContent() (Unity 6.7 and later) is called, so expand the arguments
 
-                if (labelArgument is IInvocationOperation { TargetMethod: { Name: "TrTextContent" } } labelInvocation)
+                if (labelArgument is IInvocationOperation labelInvocation && IsLocalizedTextContentMethod(labelInvocation.TargetMethod))
                 {
                     var args = labelInvocation.Arguments;
                     if (args.Length >= 1) labelArgument = labelInvocation.Arguments[0].Value;
@@ -199,6 +199,16 @@ public class UnityEditorGuiAnalyzer
         }
 
         foreach (var childOperation in operation.ChildOperations) AnalyzeOperation(currentMethod, childOperation);
+    }
+
+    private static bool IsLocalizedTextContentMethod(IMethodSymbol method)
+    {
+        return method.Name switch
+        {
+            "TrTextContent" => true,
+            "TextContent" => method.ContainingType.Name == "L10n",
+            _ => false
+        };
     }
 
     private bool TryGetParameter(IInvocationOperation invocation, string name,
